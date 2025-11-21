@@ -1,0 +1,284 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-sclable=no">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Enter your description here" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous">
+
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'PureAura/CSS/style.css'%}">
+    <link rel="stylesheet" href="{% static 'PureAura/CSS/media.css' %}">
+    <title>Pure Aura</title>
+  </head>
+
+  <body>
+
+    <header>
+      <!-- Top Bar -->
+      <div class="top-bar py-2">
+        <div
+          class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+          <!-- Left Section: Phone & Email -->
+          <div class="d-flex align-items-center mb-2 mb-md-0">
+            <i class="fas fa-phone-alt"></i>
+            <span>+91-8653222715</span>
+            <span class="mx-3">|</span>
+            <i class="fas fa-envelope"></i>
+            <span>pureaura@justdial.com</span>
+          </div>
+
+          <!-- Middle Section: Social Icons -->
+          <div class="mb-2 mb-md-0">
+            <a href="#" class="mx-2"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="mx-2"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="mx-2"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="mx-2"><i class="fab fa-twitter"></i></a>
+          </div>
+
+          <!-- Right Section: Location & Track Order -->
+          <div class="d-flex align-items-center">
+            <span class="mr-3"><i class="fas fa-map-marker-alt"></i>
+              Barasat</span>
+            <a href="#" class="mr-3"><i class="fas fa-truck"></i> Track
+              Order</a>
+          </div>
+        </div>
+      </div>
+      <!-- End Top Bar -->
+
+      <!-- navbar -->
+      <nav class="navbar navbar-lignt bg-light shadow-lg sticky-navbar">
+
+        <!-- Logo -->
+        <a href class="navbar-brand">
+          <img src="{% static 'PureAura/images/logo.png' %}" alt
+            style="  width: 160px;" class="wd">
+        </a>
+
+        <ul class="nav-list">
+          <!-- Brands -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              Brand
+            </a>
+            <ul class="dropdown-menu">
+              <li>Top Brands</li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Aqualogica</a></li>
+              <li><a class="dropdown-item" href="#">Dove</a></li>
+              <li><a class="dropdown-item" href="#">Dot & Key</a></li>
+              <li><a class="dropdown-item" href="#">Good Vibes</a></li>
+              <li><a class="dropdown-item" href="#">L'oreal Paris</a></li>
+              <li><a class="dropdown-item" href="#">Mamaearth</a></li>
+              <li><a class="dropdown-item" href="#">Nivea</a></li>
+              <li><a class="dropdown-item" href="#">Pilgrim</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="{% url 'brpage' %}">More
+                  Brands</a></li>
+            </ul>
+          </li>
+          <!-- Beauty Advice -->
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="#" role="button" aria-expanded="false">
+              Beauty Advice
+            </a>
+          </li>
+        </ul>
+
+        <!-- search bar -->
+        <!-- Search bar (centered) -->
+
+        <form class="d-flex">
+          <input class="form-control me-2" type="search"
+            placeholder="Search for products..." aria-label="Search"
+            style="width: 300px;">
+          <button class="btn btn-primary btnhov" type="submit">
+            <i class="fas fa-search"></i> <span
+              class="d-none d-md-inline">Search</span>
+          </button>
+        </form>
+        <!--  <form class="d-flex search-bar ">
+        <div class="serel d-flex">
+          <input class="form-control d-flex justify-content-center" type="search" placeholder="Search for products..."
+            aria-label="Search" style="width: 368px;">
+          <button class="btn btn-primary d-flex btnhov" type="submit">
+            <i class="fas fa-search"></i> <span class="d-none d-md-inline">Search</span>
+          </button>
+        </div>
+      </form> -->
+
+        <div class="col-lg-4 col-md-6 d-flex justify-content-end">
+          <!-- Wishlist Section -->
+          <button class=" btn pup text-white me-2" style="height: 50%;">
+            &#x2665;&#xfe0f;
+          </button>
+          <!-- Cart Section -->
+          <button class=" btn pup text-white me-2" style="height: 50%;">
+            <i class="fas fa-shopping-cart"></i>
+          </button>
+          <!-- Orders Section with new logo -->
+          <button
+            class="btn pup text-white me-2 d-flex align-items-center justify-content-center"
+            style="height: 50%;">
+            <img src="your-new-logo.png" alt="Order Logo"
+              style="width: 30px; height: 30px;">
+          </button>
+
+          <!-- Logout Section -->
+          {% if user.is_authenticated %}
+          <a href="{% url 'loutpage' %}" class="btn btn-outline- mx-5">
+            <i class="fas fa-user"></i>
+          </a>
+          <!-- Login Section -->
+          {% else %}
+          <a href="{% url 'logpage' %}" class="btn btn-outline- mx-5">
+            <i class="fas fa-user"></i>
+          </a>
+          {% endif %}
+        </div>
+        <!-- toggle button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <nav
+          class="container-fluid d-flex justify-content-start navbar-expand-lg navbar-light bg-light">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+              <!-- Home Page Section -->
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page"
+                  href="{% url 'hmpage' %}" style="margin: 0 20px;">Home</a>
+              </li>
+              <!-- New Launches Section -->
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page"
+                  href="{% url 'hmpage' %}" style="margin: 0 20px;">New
+                  launches</a>
+              </li>
+
+              <!-- Skin Section -->
+              <li class="nav-item dropdown">
+                <a class="nav-link " href="#" role="button"
+                  style="margin: 0 20px;">
+                  Skin
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Something else
+                      here</a></li>
+                </ul>
+              </li>
+              <!-- Hair Section -->
+              <li class="nav-item dropdown">
+                <a class="nav-link " href="#" role="button"
+                  style="margin: 0 20px;">
+                  Hair
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Something else
+                      here</a></li>
+                </ul>
+              </li>
+              <!-- Bath & Body Section -->
+              <li class="nav-item dropdown">
+                <a class="nav-link " href="#" role="button"
+                  style="margin: 0 20px;">
+                  Bath & Body
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Something else
+                      here</a></li>
+                </ul>
+              </li>
+              <!-- Baby Section -->
+              <li class="nav-item dropdown">
+                <a class="nav-link " href="#" role="button"
+                  style="margin: 0 20px;">
+                  Baby
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Something else
+                      here</a></li>
+                </ul>
+              </li>
+              <!-- Combos Section -->
+              <li class="nav-item dropdown">
+                <a class="nav-link " href="#" role="button"
+                  style="margin: 0 20px;">
+                  Combos
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Something else
+                      here</a></li>
+                </ul>
+              </li>
+              <!-- Health & Wellness Section -->
+              <li class="nav-item dropdown">
+                <a class="nav-link " href="#" role="button"
+                  style="margin: 0 20px;">
+                  Health & Wellness
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Something else
+                      here</a></li>
+                </ul>
+              </li>
+              <!-- Men Section -->
+              <li class="nav-item dropdown">
+                <a class="nav-link " href="#" role="button"
+                  style="margin: 0 20px;">
+                  Men
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Something else
+                      here</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+    </header>

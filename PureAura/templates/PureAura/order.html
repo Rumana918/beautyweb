@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Orders</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .order-card {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      transition: box-shadow 0.3s ease;
+    }
+    .order-card:hover {
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .order-header {
+      background-color: #1976d2;
+      color: white;
+      padding: 15px;
+      border-radius: 10px 10px 0 0;
+      font-weight: bold;
+    }
+    .order-body {
+      padding: 15px;
+    }
+    .btn-track {
+      background-color: #ff5722;
+      color: white;
+      font-weight: bold;
+    }
+    .btn-track:hover {
+      background-color: #e64a19;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container my-5">
+  <h2 class="mb-4">My Orders</h2>
+
+  <!-- Order 1 -->
+  <div class="order-card">
+    <div class="order-header d-flex justify-content-between">
+      <span>Order #123456789</span>
+      <span>Placed on: 20 April 2025</span>
+    </div>
+    <div class="order-body row align-items-center">
+      <div class="col-md-2">
+        <img src="https://via.placeholder.com/100" class="img-fluid rounded" alt="Product Image">
+      </div>
+      <div class="col-md-6">
+        <h6>Flipkart SmartBuy Decent 3 Section Lock Lunch Box</h6>
+        <p class="mb-1"><small>Sold by: OMORTEX</small></p>
+        <p class="mb-0"><strong>₹130</strong> | Qty: 1</p>
+      </div>
+      <div class="col-md-4 text-end">
+        <p class="text-success">Delivered on 24 April 2025</p>
+        <button class="btn btn-track btn-sm">View Details</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Order 2 -->
+  <div class="order-card">
+    <div class="order-header d-flex justify-content-between">
+      <span>Order #987654321</span>
+      <span>Placed on: 18 April 2025</span>
+    </div>
+    <div class="order-body row align-items-center">
+      <div class="col-md-2">
+        <img src="https://via.placeholder.com/100" class="img-fluid rounded" alt="Product Image">
+      </div>
+      <div class="col-md-6">
+        <h6>ronics Party Laser Cut, Embroidered Women White Top</h6>
+        <p class="mb-1"><small>Sold by: MiGALAXY</small></p>
+        <p class="mb-0"><strong>₹336</strong> | Qty: 1</p>
+      </div>
+      <div class="col-md-4 text-end">
+        <p class="text-warning">Out for Delivery</p>
+        <button class="btn btn-track btn-sm">Track Order</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- You can repeat more orders similarly -->
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

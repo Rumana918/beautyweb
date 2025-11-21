@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .section-header {
+      background-color: #1976d2;
+      color: white;
+      padding: 10px;
+      font-weight: bold;
+      border-radius: 8px 8px 0 0;
+    }
+    .payment-method-card {
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    .payment-method-card:hover {
+      border-color: #1976d2;
+      background-color: #e3f2fd;
+    }
+    .btn-orange {
+      background-color: #ff5722;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-weight: bold;
+    }
+    .btn-orange:hover {
+      background-color: #e64a19;
+    }
+    .price-summary {
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container my-5">
+  <div class="row">
+    <!-- Left Column -->
+    <div class="col-md-8">
+      <div class="card mb-4">
+        <div class="section-header">
+          4 &nbsp; PAYMENT OPTIONS
+        </div>
+        <div class="card-body">
+
+          <!-- Payment Methods -->
+          <h5 class="mb-4">Select a payment method</h5>
+
+          <div class="payment-method-card">
+            <div class="d-flex align-items-center">
+              <input type="radio" name="payment" class="form-check-input me-3" checked>
+              <div>
+                <strong>Credit / Debit / ATM Card</strong><br>
+                <small>Visa, MasterCard, Rupay, Maestro</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="payment-method-card">
+            <div class="d-flex align-items-center">
+              <input type="radio" name="payment" class="form-check-input me-3">
+              <div>
+                <strong>Net Banking</strong><br>
+                <small>All major banks supported</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="payment-method-card">
+            <div class="d-flex align-items-center">
+              <input type="radio" name="payment" class="form-check-input me-3">
+              <div>
+                <strong>UPI / BHIM</strong><br>
+                <small>Google Pay, PhonePe, Paytm, BHIM</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="payment-method-card">
+            <div class="d-flex align-items-center">
+              <input type="radio" name="payment" class="form-check-input me-3">
+              <div>
+                <strong>Cash on Delivery</strong><br>
+                <small>Pay with cash once order arrives</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Details Form (optional) -->
+          <div class="mt-4">
+            <h6>Enter Card Details</h6>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <input type="text" class="form-control" placeholder="Card Number">
+              </div>
+              <div class="col-md-3">
+                <input type="text" class="form-control" placeholder="Expiry (MM/YY)">
+              </div>
+              <div class="col-md-3">
+                <input type="text" class="form-control" placeholder="CVV">
+              </div>
+              <div class="col-12">
+                <input type="text" class="form-control" placeholder="Name on Card">
+              </div>
+            </div>
+          </div>
+
+          <!-- Pay Button -->
+          <div class="text-end mt-4">
+            <button class="btn btn-orange">PAY ₹469</button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column - Price Summary -->
+    <div class="col-md-4">
+      <div class="price-summary">
+        <h6>PRICE DETAILS</h6>
+        <hr>
+        <div class="d-flex justify-content-between">
+          <p>Price (2 items)</p>
+          <p>₹466</p>
+        </div>
+        <div class="d-flex justify-content-between">
+          <p>Delivery Charges</p>
+          <p class="text-success">FREE</p>
+        </div>
+        <div class="d-flex justify-content-between">
+          <p>Platform Fee</p>
+          <p>₹3</p>
+        </div>
+        <hr>
+        <div class="d-flex justify-content-between fw-bold">
+          <p>Total Payable</p>
+          <p>₹469</p>
+        </div>
+        <p class="text-success small mt-2">You saved ₹1,129 on this order</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

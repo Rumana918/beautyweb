@@ -1,0 +1,369 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* home page css */
+
+/* loder-css */
+        /* Full-screen loader styling */
+        .loader-container {
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          /* background-color: rgba(250, 246, 246, 0.8); */
+          background: white;
+          z-index: 9999;
+          /* Make sure the loader appears above everything else */
+      }
+
+      /* Loader GIF Styling */
+      .loader-gif {
+          width: 128px;
+          /* Adjust the size of the loader */
+          height: 134px;
+      }
+
+      /* Content styling (hidden by default) */
+      .content {
+          display: none;
+          /* Initially hidden */
+          padding: 20px;
+          text-align: center;
+      }
+
+      /* After the page has loaded, content will appear */
+      .show-content .loader-container {
+          display: none;
+          /* Hide the loader */
+      }
+
+      .show-content .content {
+          display: block;
+          /* Show the content */
+      }
+/* loder css end */
+
+.fr {
+  position: relative;
+  top: -20px;
+}
+
+
+.top-bar {
+  background-color: #F8BCE8;
+  /* Customize your color */
+  color: #0c061d;
+  font-size: 0.9rem;
+}
+
+.top-bar a {
+  color: #0c061d;
+  text-decoration: none;
+}
+
+
+.top-bar i {
+  margin-right: 6px;
+}
+
+.fd {
+
+  height: 0px;
+  margin: 0 176px;
+
+}
+
+.we {
+  width: 35%;
+}
+
+.my-l {
+  position: relative;
+  right: 644px;
+  width: 470px;
+  
+}
+/* before search bar */
+/* Navigation list styling */
+.nav-list {
+  display: flex;
+  list-style: none; /* Remove bullet points */
+}
+
+/* List item styling */
+.nav-list li {
+  margin: 0 15px; /* Adds space between the list items */
+}
+
+/* Link styling */
+.nav-list a {
+  text-decoration: none; /* Remove underline */
+  font-size: 16px;
+  color: #333; /* Dark text color */
+  font-weight: 500; /* Slightly bold text */
+  padding: 8px 15px; /* Adds padding around the links */
+  border-radius: 5px; /* Rounded corners */
+  transition: background-color 0.3s, color 0.3s; /* Smooth color change on hover */
+}
+
+/* Hover effect on links */
+.nav-list a:hover {
+  background-color: #6610f2; /* Change background color on hover */
+  color: white; /* Change text color on hover */
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+  .nav-list {
+    flex-direction: column; /* Stack the items vertically on small screens */
+    align-items: center; /* Center the items */
+  }
+
+  .nav-list li {
+    margin: 10px 0; /* Adds space between stacked items */
+  }
+}
+
+   /* Show dropdown on hover */
+   .nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0; /* Optional: Fix slight jump */
+}
+
+
+/* Ensure the search bar is centered and responsive */
+.search-bar {
+  width: 50%;
+  /* Default width */
+}
+.imsl{
+  height: 483px;
+}
+
+.sticky-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000; /* Ensures the navbar stays on top of other elements */
+  width: 100%;
+}
+.pup{
+  background-color: #8d00f9;
+}
+.pup:hover{
+  background-color: #7f19aa;
+}
+
+.serel{
+  margin: 0 312px;
+}
+
+
+.carousel-indicators li {
+  box-sizing: content-box;
+  -ms-flex: 0 1 auto;
+  flex: 0 1 auto;
+  width: 17px;
+  height: 12px;
+  margin-right: 3px;
+  margin-left: 3px;
+  text-indent: -999px;
+  cursor: pointer;
+  background-color: #02ccfe;
+  background-clip: padding-box;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  opacity: .5;
+  transition: opacity .6s ease;
+}
+ 
+.lc{
+  border-radius: 50%;
+  margin: 0 12px;
+}
+
+
+.carousel-indicators li {
+  box-sizing: content-box;
+  -ms-flex: 0 1 auto;
+  flex: 0 1 auto;
+  width: 17px;
+  height: 12px;
+  margin-right: 3px;
+  margin-left: 3px;
+  text-indent: -999px;
+  cursor: pointer;
+  background-color: #BC0BF8;
+  background-clip: padding-box;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  opacity: .5;
+  transition: opacity .6s ease;
+}
+
+.lc:hover{
+    background-color: #845694;
+}
+
+.navbar-light .navbar-nav .active > .nav-link, .navbar-light .navbar-nav .nav-link.active, .navbar-light .navbar-nav .nav-link.show, .navbar-light .navbar-nav .show > .nav-link .cor{
+  color: rgba(147, 48, 48, 0.9);
+}
+
+.navbar-light .navbar-nav .nav-link.active .cor:hover{
+  color: #BC0BF8;
+}
+/* 
+for card */
+.car{
+  margin: 12px -215px;
+  padding: 3px;
+  justify-content: center;
+  background: #ebd3f4;
+  box-shadow: 9px 8px 10px;
+  
+}
+.pro{
+  max-width: 300px;
+  margin: auto;
+}
+
+.btn-outline-primary {
+  color: #BC0BF8;
+  border-color: #BC0BF8;
+}
+.btn-outline-primary:hover {
+  color: #fff;
+  background-color: #8d00f9;
+  border-color: #8d00f9;
+}
+
+
+/* login and signup page css */
+
+/* Google Poppins Font CDN Link */
+@import url(https://fonts.googleapis.com/css2?family=Poppins%3Awght%40300%3B400%3B500%3B600%3B700%3B800%3B900&display=swap);
+
+
+/* Variables */
+:root{
+    --primary-font-family: 'Poppins', sans-serif;
+    --light-white : #f5f8fa;
+    --gray : #5e6278;
+    --gray-1: #e3e3e3;
+}
+body{
+    font-family:var(--primary-font-family);
+    font-size: 14px;
+}
+
+.logimg{
+    height: 111px;
+    align-content: center;
+}
+
+
+/* Main CSS */
+.wrapper{
+    padding: 0 0 100px;
+    background-image: url("images/bg.png");
+    background-position: bottom center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-attachment: fixed;
+    min-height: 100%;
+}
+.wrapper .logo img{
+    max-width: 40%;
+}
+.wrapper input{
+    background-color: var(--light-white);
+    border-color: var(--light-white);
+    color: var(--gray);
+}
+.wrapper input:focus{
+    box-shadow: none;
+}
+.wrapper .password-info{
+  font-size: 10px;
+}
+.wrapper .submit_btn{
+    padding: 15px;
+    font-weight: 500;
+}
+.wrapper .login_with{
+    padding: 15px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+}
+.wrapper .submit_btn:focus,
+.wrapper .login_with:focus{
+    box-shadow: none;
+}
+.wrapper .login_with:hover{
+    background-color: var(--gray-1);
+    border-color: var(--gray-1);
+}
+.wrapper .login_with img{
+    max-width: 8%;
+}
+
+.btn-primary {
+    color: #fff;
+    background-color: #b100ff;
+    border-color: #b100ff;
+}
+.btnhov:hover{
+    color: #fff;
+    background-color: #691e8a;
+    border-color: #7f19aa;
+}
+
+/* Skin section hover */
+.mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  padding: 2rem;
+  display: none;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.nav-item:hover .mega-menu {
+  display: flex;
+}
+
+.mega-menu-column {
+  flex: 1;
+  padding: 0 1rem;
+}
+
+.mega-menu h6 {
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.mega-menu a {
+  display: block;
+  color: #333;
+  margin: 4px 0;
+  text-decoration: none;
+}
+
+.mega-menu a:hover {
+  text-decoration: underline;
+}
+
+.nav-link.active {
+  color: #e91e63; /* Highlighted color like in image */
+}
+
